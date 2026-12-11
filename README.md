@@ -18,8 +18,11 @@ Each category builds into its own `.apkg` → its own link. Import just the one 
 | `always-forget` (не запоминаются) | — | `Korean Always Forget` | https://koreaby2026.github.io/korean/korean_forget.apkg |
 | `2A` (учебник, урок 2A) | — | `Korean 2A` | https://koreaby2026.github.io/korean/korean_2a.apkg |
 | `exam` (слова к экзамену 2A, из Exam_prep_pack) | 128 | `Korean 2A Exam` | https://koreaby2026.github.io/korean/korean_2a_exam.apkg |
+| уроки 1-1 по датам (конспекты из Уроки_1-1 + слова, которые забываю) | 123 | `Korean 1-1::Words I forget`, `Korean 1-1::<дата урока>` | https://koreaby2026.github.io/korean/korean_lessons.apkg |
 
 Regenerate after editing `vocab.csv`: `python build_anki.py`.
+
+The lessons deck is separate from `vocab.csv`: word lists live inside `build_anki_lessons.py` (two cards per word, KO→EN and EN→KO, with example and note); run `python build_anki_lessons.py` → `korean_lessons.apkg` + `lessons_vocab.tsv`. Re-importing a newer file updates cards and keeps review progress.
 - **`sentences.json`** — 30 sentences for full-translation practice
 - **`texts.json`** — 6 short reading texts at TOPIK 1B level with glossaries
 - **`quiz.py`** — terminal-based quiz (alternative to web; words only)
