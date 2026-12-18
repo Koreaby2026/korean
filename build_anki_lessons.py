@@ -65,6 +65,13 @@ forgotten = [
  ("계획을 세우다","to make plans","연말에 보통 내년 계획을 세워요.","At the end of the year I usually make plans for next year.","One object: 연말 계획을 세워요, not 연말을 계획을."),
  ("장식하다","to decorate","연말에 집을 장식해요.","I decorate the house at the end of the year.","집을 장식하다, 트리를 장식하다."),
  ("만들다 → 만들려고","to make → planning to make","맛있는 음식을 만들려고 해요.","I’m planning to make delicious food.","ㄹ-stem: 만들려고, 만들어요, 만드는 (not 만으려고)."),
+ ("창문을 닫다","to close the window","창문을 닫아 드릴까요?","Shall I close the window for you?","닫다 = close, 들다 = carry. Not 창문을 들어 드릴까요."),
+ ("부르다 → 불러","to call → (calling)","택시를 불러 드릴까요?","Shall I call a taxi for you?","르 irregular: 불러요, 불렀어요. Not 부러."),
+ ("드리다 · 드릴까요?","to give / do for someone (respectful)","가방을 들어 드릴까요?","Shall I carry your bag?","Spelling: 드릴까요, not 둘릴까요."),
+ ("N에 전화하다","to call a place","호텔에 전화해 드릴까요?","Shall I call the hotel for you?","Place + 에, person + 한테: 친구한테 전화하다."),
+ ("-(으)ㄴ 적이 있어요 / 없어요","I have / have never done","도움을 받은 적이 있어요.","I have received help before.","Choose 있어요 or 없어요 to match your story; 없어요 = never."),
+ ("다른 사람이","another person (subject)","다른 사람이 저를 도와줬어요.","Someone else helped me.","Don’t drop the subject particle 이/가."),
+ ("지난번에 / 지난 여행에서","last time / on my last trip","지난번에 여행할 때 길을 잃었어요.","Last time when I traveled, I got lost.","Not 지난 여행을 가서."),
 ]
 
 lesson = [
@@ -163,15 +170,57 @@ lesson_1211 = [
  ("N 드릴까요?","Would you like N?","따뜻한 물 드릴까요?","Would you like some warm water?","드리다 = to give (respectful). N 가져다 드릴까요? = shall I bring N?"),
 ]
 
+lesson_1218 = [
+ ("성격","personality","어떤 성격이에요?","What’s your personality like?",""),
+ ("내성적이다","introverted","저는 내성적인 편이에요.","I tend to be introverted.","내 = inside. Before a noun: 내성적인."),
+ ("외향적이다","extroverted · outgoing","제 친구는 외향적이에요.","My friend is outgoing.","외 = outside."),
+ ("적극적이다","proactive · active","새로운 일에 적극적이에요.","I’m proactive about new things.","Opposite: 소극적이다."),
+ ("소극적이다","passive · reserved","모임에서 소극적인 편이에요.","I tend to be reserved at gatherings.",""),
+ ("소심하다","timid · hesitant","어렸을 때는 소심했어요.","I was timid when I was little.","소심해지다 = to get shy / hesitant."),
+ ("꼼꼼하다","detail-oriented · meticulous","일할 때 꼼꼼한 편이에요.","I tend to be meticulous at work.",""),
+ ("덜렁대다","to be careless · scatterbrained","가끔 덜렁대요.","I’m careless sometimes.","Verb: 덜렁대는 편이에요."),
+ ("계획적이다","likes to plan ahead","여행할 때 계획적이에요.","I plan ahead when I travel.","MBTI J. 계획을 세우다 = to make a plan."),
+ ("즉흥적이다","spontaneous","저는 즉흥적인 편이에요.","I tend to be spontaneous.","MBTI P."),
+ ("신중하다","careful · cautious","새로운 것을 고를 때는 신중한 편이에요.","I tend to be cautious when choosing something new.","신중하게 = carefully."),
+ ("고르다 (골라요)","to choose · to pick","옷을 신중하게 골라요.","I choose clothes carefully.","르: 골라요, 골랐어요, 고를 때."),
+ ("심리학","psychology","대학교에서 심리학을 전공했어요.","I majored in psychology in college.","Pronounced [심니학]."),
+ ("전공하다","to major in","심리학을 전공했어요.","I majored in psychology.","전공 = major (noun)."),
+ ("낯을 가리다","to be shy around new people","저는 낯을 많이 가리는 편이에요.","I tend to be shy around new people.","Verb: 가리는 편이에요."),
+ ("사람들과 잘 어울리다","to get along well with people","저는 사람들과 잘 어울리는 편이에요.","I tend to get along well with people.","N과/와 어울리다."),
+ ("친해지다","to become close · get to know","친해지면 말을 많이 해요.","Once we’re close, I talk a lot.","친하다 + 아/어지다."),
+ ("먼저 다가가다","to approach someone first","먼저 다가가는 편이에요.","I tend to approach people first.",""),
+ ("눈치","social awareness","눈치가 빠른 편이에요.","I’m pretty good at reading the room.","눈치를 보다 / 빠르다 / 느리다 / 없다 / 채다."),
+ ("눈치를 보다","to watch others’ reactions · worry what they think","새로운 사람을 만나면 눈치를 많이 봐요.","When I meet new people, I worry a lot about how they react.",""),
+ ("눈치가 빠르다 / 느리다","quick / slow to pick up on cues","제 친구는 눈치가 빨라요.","My friend is good at reading the room.","빨라요 / 느려요."),
+ ("눈치가 없다","bad at reading the room","제 친구는 눈치가 조금 없어요.","My friend isn’t very good at picking up on cues.",""),
+ ("눈치를 채다","to notice · to catch on","제 기분을 바로 눈치를 챘어요.","He noticed my mood right away.","Similar: 알아차리다."),
+ ("알아차리다","to notice · to realize","친구가 기분이 안 좋으면 바로 알아차려요.","If a friend is in a bad mood, I notice right away.",""),
+ ("예민하다","sensitive · irritable","피곤하면 예민해져요.","When I’m tired, I get irritable.",""),
+ ("긴장하다 / 긴장되다","to be nervous / to get nervous","발표할 때 긴장해요.","I get nervous when I give a presentation.","발표하다 = to present."),
+ ("실수하다","to make a mistake","긴장하면 실수를 많이 해요.","If I’m nervous, I make many mistakes.","작은 실수도 놓치지 않아요 = I don’t miss even small mistakes."),
+ ("짜증이 나다","to get annoyed","피곤하면 작은 일에도 짜증이 나요.","When I’m tired, even small things annoy me.",""),
+ ("놓치다","to miss (a mistake, a chance)","작은 실수도 놓치지 않아요.","I don’t miss even small mistakes.",""),
+ ("참여하다","to take part","새로운 활동이 있으면 먼저 참여해요.","If there’s a new activity, I join first.","활동 = activity."),
+ ("고치다","to fix · to change (a habit)","고치고 싶은 성격이 있어요?","Is there anything about your personality you’d like to change?",""),
+ ("비슷하다","to be similar","MBTI와 실제 성격이 비슷해요.","My MBTI and my actual personality are similar.","-다고 생각해요 = I think that."),
+ ("미리","in advance","호텔을 미리 예약해요.","I book hotels in advance.",""),
+ ("어렸을 때","when I was a child","어렸을 때는 소심했어요.","When I was little, I was timid.","-았/었을 때 = when (past)."),
+ ("-(으)면","if · when (condition → result)","새로운 사람을 만나면 소심해져요.","When I meet new people, I get shy.","Focus on condition and result."),
+ ("-(으)ㄹ 때","when · while (time, situation)","여행할 때 즉흥적인 편이에요.","I tend to be spontaneous when I travel.","Focus on the time / situation. 고를 때, 일할 때."),
+ ("A-아/어지다","to become A","새로운 일을 시작할 때는 소심해져요.","I get hesitant when I start something new.","소심해지다, 친해지다, 예민해지다, 건강해지다."),
+]
+
 d1 = genanki.Deck(2059400110, "Korean 1-1::Words I forget")
 d2 = genanki.Deck(2059400111, "Korean 1-1::2026-12-03 연말 계획")
 d3 = genanki.Deck(2059400112, "Korean 1-1::2026-11-28 테니스 · 동네")
 d4 = genanki.Deck(2059400113, "Korean 1-1::2026-12-11 도움 주기")
+d5 = genanki.Deck(2059400114, "Korean 1-1::2026-12-18 성격과 MBTI")
 for row in forgotten: d1.add_note(N(*row, tags=("forgotten","korean-1-1")))
 for row in lesson:    d2.add_note(N(*row, tags=("lesson-2026-12-03","korean-1-1")))
 for row in lesson_1128: d3.add_note(N(*row, tags=("lesson-2026-11-28","korean-1-1")))
 for row in lesson_1211: d4.add_note(N(*row, tags=("lesson-2026-12-11","korean-1-1")))
-genanki.Package([d1, d2, d3, d4]).write_to_file("korean_lessons.apkg")
+for row in lesson_1218: d5.add_note(N(*row, tags=("lesson-2026-12-18","korean-1-1")))
+genanki.Package([d1, d2, d3, d4, d5]).write_to_file("korean_lessons.apkg")
 
 with open("lessons_vocab.tsv","w",encoding="utf-8",newline="") as f:
     w = csv.writer(f, delimiter="\t")
@@ -180,4 +229,5 @@ with open("lessons_vocab.tsv","w",encoding="utf-8",newline="") as f:
     for row in lesson:    w.writerow(["2026-12-03 연말 계획",*row])
     for row in lesson_1128: w.writerow(["2026-11-28 테니스 · 동네",*row])
     for row in lesson_1211: w.writerow(["2026-12-11 도움 주기",*row])
-print(len(forgotten), len(lesson), len(lesson_1128), len(lesson_1211))
+    for row in lesson_1218: w.writerow(["2026-12-18 성격과 MBTI",*row])
+print(len(forgotten), len(lesson), len(lesson_1128), len(lesson_1211), len(lesson_1218))

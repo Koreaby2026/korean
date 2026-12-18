@@ -18,7 +18,7 @@ Each category builds into its own `.apkg` → its own link. Import just the one 
 | `always-forget` (не запоминаются) | — | `Korean Always Forget` | https://koreaby2026.github.io/korean/korean_forget.apkg |
 | `2A` (учебник, урок 2A) | — | `Korean 2A` | https://koreaby2026.github.io/korean/korean_2a.apkg |
 | `exam` (слова к экзамену 2A, из Exam_prep_pack) | 128 | `Korean 2A Exam` | https://koreaby2026.github.io/korean/korean_2a_exam.apkg |
-| уроки 1-1 по датам (конспекты из Уроки_1-1 + слова, которые забываю) | 123 | `Korean 1-1::Words I forget`, `Korean 1-1::<дата урока>` | https://koreaby2026.github.io/korean/korean_lessons.apkg |
+| уроки 1-1 по датам (конспекты из Уроки_1-1 + слова, которые забываю) | 167 | `Korean 1-1::Words I forget`, `Korean 1-1::<дата урока>` | https://koreaby2026.github.io/korean/korean_lessons.apkg |
 | `2a-circled` (слова 2A, обведённые в 색인 учебника 11.12.2026) | 34 | `Korean 2A::Circled in index` | https://koreaby2026.github.io/korean/korean_2a_circled.apkg |
 | `conversation-2a` (세종한국어 회화 2-1, слова уроков 1–7 из листов Печать_Conversation_2A) | 160 | `Korean Conversation 2A::Unit N` | https://koreaby2026.github.io/korean/korean_conversation_2a.apkg |
 
