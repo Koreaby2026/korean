@@ -20,10 +20,11 @@ Each category builds into its own `.apkg` → its own link. Import just the one 
 | `exam` (слова к экзамену 2A, из Exam_prep_pack) | 128 | `Korean 2A Exam` | https://koreaby2026.github.io/korean/korean_2a_exam.apkg |
 | уроки 1-1 по датам (конспекты из Уроки_1-1 + слова, которые забываю) | 123 | `Korean 1-1::Words I forget`, `Korean 1-1::<дата урока>` | https://koreaby2026.github.io/korean/korean_lessons.apkg |
 | `2a-circled` (слова 2A, обведённые в 색인 учебника 11.12.2026) | 34 | `Korean 2A::Circled in index` | https://koreaby2026.github.io/korean/korean_2a_circled.apkg |
+| `conversation-2a` (세종한국어 회화 2-1, слова уроков 1–7 из листов Печать_Conversation_2A) | 160 | `Korean Conversation 2A::Unit N` | https://koreaby2026.github.io/korean/korean_conversation_2a.apkg |
 
 Regenerate after editing `vocab.csv`: `python build_anki.py`.
 
-The lessons deck is separate from `vocab.csv`: word lists live inside `build_anki_lessons.py` (two cards per word, KO→EN and EN→KO, with example and note); run `python build_anki_lessons.py` → `korean_lessons.apkg` + `lessons_vocab.tsv`. Same for `build_anki_circled.py` → `korean_2a_circled.apkg` + `circled_vocab.tsv`. Re-importing a newer file updates cards and keeps review progress.
+The lessons deck is separate from `vocab.csv`: word lists live inside `build_anki_lessons.py` (two cards per word, KO→EN and EN→KO, with example and note); run `python build_anki_lessons.py` → `korean_lessons.apkg` + `lessons_vocab.tsv`. Same for `build_anki_circled.py` → `korean_2a_circled.apkg` + `circled_vocab.tsv`, and `build_anki_conversation2a.py` (reads UNITS from Печать_Conversation_2A/build_vocab_sheets.py) → `korean_conversation_2a.apkg` + `conversation_2a_vocab.tsv`. Re-importing a newer file updates cards and keeps review progress.
 - **`sentences.json`** — 30 sentences for full-translation practice
 - **`texts.json`** — 6 short reading texts at TOPIK 1B level with glossaries
 - **`quiz.py`** — terminal-based quiz (alternative to web; words only)
