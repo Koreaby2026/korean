@@ -206,7 +206,7 @@ lesson_1218 = [
  ("미리","in advance","호텔을 미리 예약해요.","I book hotels in advance.",""),
  ("어렸을 때","when I was a child","어렸을 때는 소심했어요.","When I was little, I was timid.","-았/었을 때 = when (past)."),
  ("-(으)면","if · when (condition → result)","새로운 사람을 만나면 소심해져요.","When I meet new people, I get shy.","Focus on condition and result."),
- ("-(으)ㄹ 때","when · while (time, situation)","여행할 때 즉흥적인 편이에요.","I tend to be spontaneous when I travel.","Focus on the time / situation. 고를 때, 일할 때."),
+ ("-(으)ㄹ 때 vs -(으)면","when (time, situation) vs if/when (condition)","여행할 때 즉흥적인 편이에요.","I tend to be spontaneous when I travel.","Focus on the time / situation. 고를 때, 일할 때."),
  ("A-아/어지다","to become A","새로운 일을 시작할 때는 소심해져요.","I get hesitant when I start something new.","소심해지다, 친해지다, 예민해지다, 건강해지다."),
 ]
 
